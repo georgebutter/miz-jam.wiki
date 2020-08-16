@@ -6,6 +6,7 @@ I walked to the shops, had a beer, did some chores. I think its good to go and d
 ![Planet gravity](https://user-images.githubusercontent.com/930712/90324290-0f2bfa80-dfb0-11ea-8faf-d8982c1a2ec6.png)
 
 The other was "VVVVVVVV" where the player can flip the gravity.
+
 ![](https://user-images.githubusercontent.com/930712/90324317-7ea1ea00-dfb0-11ea-9cad-7211dcafc3d8.png)
 
 So I basically settled on a theme of a puzzle game where gravity is very odd.
