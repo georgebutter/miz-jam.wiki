@@ -19,3 +19,11 @@ I started by creating a new tileset in Tiled. I used the coloured tiles with the
 
 ![](https://user-images.githubusercontent.com/930712/90324421-089e8280-dfb2-11ea-95a8-e61a93ea911e.png)
 
+So once I had my map loading I needed to add my character.
+I added a sprite, the little yellow guy from the sprite sheet and applied some basic gravity to him.
+I made it so that it would collide with platform tiles from my tilemap.
+I added even listeners on the space bar that would reverse gravity when pressed, and stop they player from flipping it mid-air.
+I made the sprite flip so that it was always facing the direction that it is moving.
+
+![](https://user-images.githubusercontent.com/930712/90324477-abef9780-dfb2-11ea-9fe4-cb263e05d9fe.png)
+
