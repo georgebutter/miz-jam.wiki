@@ -14,3 +14,8 @@ So I basically settled on a theme of a puzzle game where gravity is very odd.
 ### Getting started
 [Cloned my Phaser Node Boilerplate](https://github.com/ButsAndCats/phaser-node-boilerplate) and update it to use Google Firebase for hosting.
 
+I knew I was going to be using these assets, so I started by building a simple asset loader and got all the images, tilemaps into the game.
+I started by creating a new tileset in Tiled. I used the coloured tiles with the transparent background with no spacing between them. Then I was able to start drawing out the map. I didn't spend long doing this, just enough to get setup and test. I have had issues exporting Tiled before so I didn't want to waste a load of time creating an awesome map just to find out it doesn't work.
+
+![](https://user-images.githubusercontent.com/930712/90324421-089e8280-dfb2-11ea-95a8-e61a93ea911e.png)
+
